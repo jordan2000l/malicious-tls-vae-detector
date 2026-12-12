@@ -20,7 +20,7 @@
 * **漏報率削減 75%**：漏抓之惡意釣魚憑證由 172 例大幅降至 43 例。
 * **高特徵密度**：Gini Importance 分析顯示 VAE 結構特徵之平均重要性（`0.0255`）為傳統文字元數據的 2 倍以上。
 
-![Model Comparison](assets/model_comparison_95_ci.png)
+
 ![Confusion Matrix](assets/confusion_matrix.png)
 ![ROC Curve](assets/roc_curve.png)
 ![Feature Importance](assets/feature_importance.png)
